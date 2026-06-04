@@ -1,0 +1,41 @@
+{
+  "version": "Kenya Essential Medicines List 2023",
+  "source": "Ministry of Health Kenya",
+  "medicines": [
+    {"name": "Amoxicillin", "tier": [2, 3, 4, 5, 6], "form": "capsule 250mg/500mg", "indications": ["respiratory infection", "ear infection", "urinary tract infection"], "contraindications": ["penicillin allergy"]},
+    {"name": "Paracetamol", "tier": [1, 2, 3, 4, 5, 6], "form": "tablet 500mg / syrup 125mg/5ml", "indications": ["fever", "mild pain", "headache"], "contraindications": ["liver disease"]},
+    {"name": "ORS (Oral Rehydration Salts)", "tier": [1, 2, 3, 4, 5, 6], "form": "sachets", "indications": ["dehydration", "diarrhoea", "vomiting"], "contraindications": []},
+    {"name": "Artemether-Lumefantrine (ALu)", "tier": [2, 3, 4, 5, 6], "form": "tablet 20mg/120mg", "indications": ["uncomplicated malaria"], "contraindications": ["first trimester pregnancy", "cardiac arrhythmia"]},
+    {"name": "Zinc Sulphate", "tier": [1, 2, 3, 4, 5, 6], "form": "tablet 20mg", "indications": ["diarrhoea in children under 5"], "contraindications": []},
+    {"name": "Cotrimoxazole", "tier": [2, 3, 4, 5, 6], "form": "tablet 480mg", "indications": ["urinary tract infection", "pneumonia prophylaxis", "ear infection"], "contraindications": ["sulfa allergy", "severe renal impairment"]},
+    {"name": "Metronidazole", "tier": [2, 3, 4, 5, 6], "form": "tablet 200mg/400mg", "indications": ["amoebic dysentery", "giardiasis", "anaerobic infection"], "contraindications": ["first trimester pregnancy"]},
+    {"name": "Salbutamol", "tier": [2, 3, 4, 5, 6], "form": "inhaler 100mcg/dose", "indications": ["asthma", "bronchospasm", "difficulty breathing"], "contraindications": []},
+    {"name": "Ferrous Sulphate + Folic Acid", "tier": [1, 2, 3, 4, 5, 6], "form": "tablet", "indications": ["anaemia", "pregnancy"], "contraindications": []},
+    {"name": "Mebendazole", "tier": [1, 2, 3, 4, 5, 6], "form": "tablet 500mg", "indications": ["intestinal worms", "helminthiasis"], "contraindications": ["pregnancy first trimester"]}
+  ],
+  "triage_protocols": {
+    "EMERGENCY": {
+      "signs": ["seizure", "mtetemeko", "convulsion", "difficulty breathing", "shida ya kupumua", "heavy bleeding", "damu nyingi", "loss of consciousness", "kupoteza fahamu", "chest pain", "maumivu ya kifua", "severe dehydration child", "baby not breathing"],
+      "action": "CALL 0800 723 253 IMMEDIATELY / PIGA SIMU 0800 723 253 SASA HIVI",
+      "response_dholuo": "TEKO! Kelne hospital kapok. Piem 0800 723 253.",
+      "response_swahili": "DHARURA! Peleka hospitali SASA. Piga 0800 723 253.",
+      "response_english": "EMERGENCY! Go to hospital NOW. Call 0800 723 253."
+    },
+    "SEE_DOCTOR_TODAY": {
+      "signs": ["high fever", "homa kali", "rash", "upele", "jaundice", "njano", "blood in urine", "damu mkojoni", "persistent vomiting", "kutapika sana"],
+      "action": "Visit nearest health facility today",
+      "response_swahili": "Nenda kituo cha afya LEO. Hali yako inahitaji daktari."
+    },
+    "HOME_CARE": {
+      "signs": ["mild fever", "homa ndogo", "runny nose", "mafua", "mild cough", "kikohozi kidogo", "mild diarrhoea"],
+      "action": "Home management with monitoring",
+      "response_swahili": "Unaweza kutibiwa nyumbani. Fuatilia dalili zako."
+    }
+  },
+  "facilities": {
+    "homa_bay": {"name": "Homa Bay County Referral Hospital", "phone": "+254 59 22076", "tier": 5},
+    "siaya": {"name": "Siaya County Referral Hospital", "phone": "+254 57 20107", "tier": 5},
+    "kisumu": {"name": "Jaramogi Oginga Odinga Teaching Hospital", "phone": "+254 57 202 5351", "tier": 6},
+    "chv_hotline": {"name": "AfyaTech CHV Supervisor Line", "phone": "0800 723 253", "tier": 1}
+  }
+}
